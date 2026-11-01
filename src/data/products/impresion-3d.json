@@ -1,283 +1,231 @@
 [
   {
     "rank": 1,
-    "nombre": "Recambios de Filamento para Bolígrafo 3D",
-    "descripcion_corta": "Recambios de Filamento para Bolígrafo 3D, 32/15/10 Colores, PLA de 1.75mm, Cada Color 10 Pies (3m), Total 320/150/100 Pies (96/45/30m), Color Aleatorio",
+    "nombre": "Filamento de impresora 3D Multicolor",
+    "descripcion_corta": "Filamento de impresora 3D Multicolor, filamento de impresión brillante de seda PLA de 1,75mm de doble/tri Color, 250g (0,55 libras) apto para la mayoría de",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (783 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–4",
+    "precio_referencia": "$7–8",
     "imagen": "/img/impresion-3d/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007171187424.html",
-    "badge": "El más vendido",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008933131500.html",
+    "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005007171187424",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007171187424.html",
-      "capturado": "2026-10-01",
+      "id": "1005008933131500",
+      "orders": 783,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005008933131500.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 2,
-    "nombre": "Hotend 2.0 mejorado para Bambu Lab A1",
-    "descripcion_corta": "Cabeza de impresión de última generación con mejoras en disipación térmica y rendimiento.",
+    "nombre": "Kit de Hotend para Bambu Lab A2L A1 A1 Mini",
+    "descripcion_corta": "Kit de Hotend para Bambu Lab A2L A1 A1 Mini, Boquilla A1 Integrada de Acero Inoxidable de Alta Precisión, Misma Calidad que la Original",
     "por_que_comprarlo": [
-      "Mejor control de temperatura y estabilidad",
-      "Compatibilidad directa con Bambu Lab A1",
-      "Aumenta la precisión en impresiones complejas"
+      "Está entre lo más pedido de su categoría en AliExpress (846 vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–2",
+    "precio_referencia": "$4–6",
     "imagen": "/img/impresion-3d/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007217932479.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010747712462.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Tipo",
-        "v": "Hotend 2.0"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "Bambu Lab A1"
-      },
-      {
-        "k": "Material",
-        "v": "Aleación resistente al calor"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005007217932479",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007217932479.html",
-      "capturado": "2026-10-01",
-      "prevRank": 2
+      "id": "1005010747712462",
+      "orders": 846,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005010747712462.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 3,
-    "nombre": "Placa de Construcción para Bambu Lab A1 P1P P1S",
-    "descripcion_corta": "Placa de Construcción para Bambu Lab A1 P1P P1S, Lámina de Acero de Resorte Lisa X1C, Placa de Carbono para Impresión 3D Bambu X2D P2S, Base para Bambu X1",
+    "nombre": "Placa de impresión para las series Bambu Lab X2D/P2S/X1/P1P/A1",
+    "descripcion_corta": "Placa de impresión para las series Bambu Lab X2D/P2S/X1/P1P/A1, de 256 x 256 mm, fabricada en acero para muelles, con impresión a doble cara, placa de impr",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (938 vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$7–8",
+    "precio_referencia": "$16–19",
     "imagen": "/img/impresion-3d/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009356565432.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010079984855.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005009356565432",
-      "orders": 5000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005009356565432.html",
-      "capturado": "2026-10-01",
+      "id": "1005010079984855",
+      "orders": 938,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005010079984855.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 4,
-    "nombre": "Kit de Hotend para Bambu Lab A1/A1 Mini/A2L",
-    "descripcion_corta": "Kit de Hotend para Bambu Lab A1/A1 Mini/A2L, conjunto de hotend de alta velocidad, boquilla de acero endurecido de 0,2/0,4/0,6/0,8 mm, pieza para impresora",
+    "nombre": "Kit de Hotend para Bambu Lab A1/A1 Mini",
+    "descripcion_corta": "Kit de Hotend para Bambu Lab A1/A1 Mini, Conjunto de Hotend de Alta Velocidad, Boquilla de Acero Endurecido de 0.2/0.4/0.6/0.8mm, Pieza para Impresora 3D",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006850870969.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009127156091.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005006850870969",
-      "orders": 10000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005006850870969.html",
-      "capturado": "2026-10-01",
+      "id": "1005009127156091",
+      "orders": 5000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005009127156091.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 5,
-    "nombre": "Funda de silicona negra para el bloque de calentamiento del…",
-    "descripcion_corta": "Funda de silicona negra para el bloque de calentamiento del Hotend Bambu Lab A1 Mini, calcetín de silicona para Bambulab A1 Mini, calcetín de silicona A1 M",
+    "nombre": "Cepillo de silicona para limpieza de boquillas de Bambu Lab…",
+    "descripcion_corta": "Cepillo de silicona para limpieza de boquillas de Bambu Lab A1 Mini, montado en la placa caliente, para impresoras 3D Bambu Lab A1 Mini, accesorios.",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (3.000+ vendidos).",
+      "Está entre lo más pedido de su categoría en AliExpress (4.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$2–4",
     "imagen": "/img/impresion-3d/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008482531502.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010529989743.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005008482531502",
-      "orders": 3000,
+      "id": "1005010529989743",
+      "orders": 4000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005008482531502.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005010529989743.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 6,
-    "nombre": "Tubo PTFE para Bambu Lab P1P, A1 y Mini",
-    "descripcion_corta": "Tubo de teflón de alta calidad para guiar filamento en impresoras Bambu Lab.",
+    "nombre": "Para Bambu Lab P1P AMS A1 mini impresora 3D tubo de PTFE…",
+    "descripcion_corta": "Para Bambu Lab P1P AMS A1 mini impresora 3D tubo de PTFE extrusora Bowden 1,75mm ID2.5mm OD4mm piezas de filamento Bambulab",
     "por_que_comprarlo": [
-      "Compatible con múltiples modelos de Bambu Lab",
-      "Material PTFE de bajo rozamiento",
-      "Facilita cambios de filamento sin obstrucciones"
+      "Está entre lo más pedido de su categoría en AliExpress (948 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006966620068.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007300352299.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Material",
-        "v": "PTFE (teflón)"
-      },
-      {
-        "k": "Función",
-        "v": "Guía de filamento"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "P1P, A1, A1 Mini"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005006966620068",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006966620068.html",
-      "capturado": "2026-10-01",
-      "prevRank": 6
+      "id": "1005007300352299",
+      "orders": 948,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005007300352299.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 7,
-    "nombre": "Dispensador de filamento para Bambu Lab A1",
-    "descripcion_corta": "Accesorio organizador para gestionar y dispensar filamento de forma ordenada.",
+    "nombre": "Limpiaparabrisas de purga mejorado para impresoras 3D Bambu…",
+    "descripcion_corta": "Limpiaparabrisas de purga mejorado para impresoras 3D Bambu Lab A1/A1, recoge y limpiar componentes de residuos, accesorios de impresora 3D Automa",
     "por_que_comprarlo": [
-      "Mantiene el filamento organizado y protegido",
-      "Facilita el cambio rápido de materiales",
-      "Optimiza el espacio de trabajo"
+      "Está entre lo más pedido de su categoría en AliExpress (60 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–4",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012588897317.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009694053853.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Tipo",
-        "v": "Dispensador filamento"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "Bambu Lab A1"
-      },
-      {
-        "k": "Material",
-        "v": "Plástico resistente"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005012588897317",
-      "orders": 428,
-      "rating": 5,
-      "url": "https://www.aliexpress.com/item/1005012588897317.html",
-      "capturado": "2026-10-01",
-      "prevRank": 7
+      "id": "1005009694053853",
+      "orders": 60,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005009694053853.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 8,
     "nombre": "Soporte de carrete de filamento estándar",
-    "descripcion_corta": "Soporte robusto para mantener carretes de filamento durante la impresión sin enredos.",
+    "descripcion_corta": "Soporte de carrete de filamento estándar, 1KG, diseño de rodamiento, estantes consumibles, suministros, asiento fijo para filamento de impresora 3D PLA/PET",
     "por_que_comprarlo": [
-      "Previene enredos y nudos en el filamento",
-      "Mantiene tensión uniforme durante impresión",
-      "Instalación simple y universal"
+      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$3–4",
     "imagen": "/img/impresion-3d/08.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006863893191.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005946946006.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Tipo",
-        "v": "Soporte carrete"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "Carretes estándar"
-      },
-      {
-        "k": "Material",
-        "v": "Metal o plástico rígido"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005006863893191",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006863893191.html",
-      "capturado": "2026-10-01",
-      "prevRank": 8
+      "id": "1005005946946006",
+      "orders": 5000,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005005946946006.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 9,
-    "nombre": "Kit de limpieza de boquillas de impresora 3D",
-    "descripcion_corta": "Kit de limpieza de boquillas de impresora 3D, 0,2/0,25/0,3/0,35/0,4mm, limpiador de agujas de limpieza de boquillas de acero inoxidable para limpiaparabris",
+    "nombre": "Accesorios para impresora 3D Clog Poke",
+    "descripcion_corta": "Accesorios para impresora 3D Clog Poke, aguja perforadora de garganta Φ1.6mm para cualquier boquilla de 1.75mm, kit de limpieza de boquillas de impresora 3",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (975 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$8–9",
     "imagen": "/img/impresion-3d/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013255347599.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010116718509.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005013255347599",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005013255347599.html",
-      "capturado": "2026-10-01",
+      "id": "1005010116718509",
+      "orders": 975,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005010116718509.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 10,
-    "nombre": "Bolsa de Almacenamiento para Filamentos PLA",
-    "descripcion_corta": "Bolsa de Almacenamiento para Filamentos PLA, ABS, PETG, TPU, Nylon, Sellada, para Impresora 3D, con Bomba Secadora, Resistente a la Humedad, Accesorio para",
+    "nombre": "Creality-secador de filamentos",
+    "descripcion_corta": "Creality-secador de filamentos, ventilador mejorado, caja seca de filamentos, 1KG, PLA, PETG, ABS, TPU, caja de almacenamiento deshidratador, soporte de ca",
     "por_que_comprarlo": [
       "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$7–8",
+    "precio_referencia": "$55–65",
     "imagen": "/img/impresion-3d/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012010969806.html",
-    "badge": "Ticket alto",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007805487684.html",
+    "badge": "El más vendido",
     "specs": [],
     "_src": {
-      "id": "1005012010969806",
+      "id": "1005007805487684",
       "orders": 10000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005012010969806.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005007805487684.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   }

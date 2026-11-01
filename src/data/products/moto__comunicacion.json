@@ -1,219 +1,6 @@
 [
   {
     "rank": 1,
-    "nombre": "Auriculares inalámbricos Bluetooth 5",
-    "descripcion_corta": "Auriculares inalámbricos Bluetooth 5,3 para casco de motocicleta, auriculares manos libres para llamadas, teléfono, auriculares impermeables para motocicle",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$7–9",
-    "imagen": "/img/moto__comunicacion/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006967388635.html",
-    "badge": "El más vendido",
-    "specs": [],
-    "_src": {
-      "id": "1005006967388635",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006967388635.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 2,
-    "nombre": "Auriculares Bluetooth 5 para casco",
-    "descripcion_corta": "Auriculares inalámbricos con Bluetooth 5.0 para recibir llamadas y música en moto.",
-    "por_que_comprarlo": [
-      "Precio accesible para entrada en comunicación móvil",
-      "Compatible con smartphones y sistemas de navegación",
-      "Fácil emparejamiento con dispositivos Bluetooth"
-    ],
-    "precio_referencia": "$8–9",
-    "imagen": "/img/moto__comunicacion/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006995179667.html",
-    "badge": "Mejor calidad-precio",
-    "specs": [
-      {
-        "k": "Conexión",
-        "v": "Bluetooth 5.0"
-      },
-      {
-        "k": "Alcance",
-        "v": "Hasta 10 metros"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "Smartphones y GPS"
-      }
-    ],
-    "_src": {
-      "id": "1005006995179667",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006995179667.html",
-      "capturado": "2026-10-01",
-      "prevRank": 2
-    }
-  },
-  {
-    "rank": 3,
-    "nombre": "Freedconn-auriculares estéreo para casco de motocicleta",
-    "descripcion_corta": "Freedconn-auriculares estéreo para casco de motocicleta, interfono de comunicación inalámbrica con Bluetooth, manos libres, para compartir música, 6 conduc",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$26–30",
-    "imagen": "/img/moto__comunicacion/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007170502672.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005007170502672",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007170502672.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 4,
-    "nombre": "Accesorio intercomunicador EJEAS V6 PRO",
-    "descripcion_corta": "Módulo compacto de comunicación para casco que se integra con sistemas existentes.",
-    "por_que_comprarlo": [
-      "Instalación sencilla en cualquier tipo de casco",
-      "Tamaño reducido sin afectar la aerodinámica",
-      "Precio muy competitivo para comunicación básica"
-    ],
-    "precio_referencia": "$6–7",
-    "imagen": "/img/moto__comunicacion/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006782929427.html",
-    "badge": null,
-    "specs": [
-      {
-        "k": "Conexión",
-        "v": "Inalámbrica"
-      },
-      {
-        "k": "Alcance",
-        "v": "Según modelo"
-      },
-      {
-        "k": "Peso",
-        "v": "Compacto y ligero"
-      }
-    ],
-    "_src": {
-      "id": "1005006782929427",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006782929427.html",
-      "capturado": "2026-10-01",
-      "prevRank": 4
-    }
-  },
-  {
-    "rank": 5,
-    "nombre": "Auriculares repuesto EJEAS V4PLUS/V6 PRO con USB tipo C",
-    "descripcion_corta": "Auriculares de reemplazo originales para sistemas EJEAS con conector USB tipo C, incluye clip de montaje y opciones de base.",
-    "por_que_comprarlo": [
-      "Compatibilidad garantizada con sistemas EJEAS V4PLUS y V6 PRO",
-      "Conector USB tipo C moderno para carga rápida y duradera",
-      "Incluye accesorios de montaje para instalación flexible"
-    ],
-    "precio_referencia": "$5–6",
-    "imagen": "/img/moto__comunicacion/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008406444254.html",
-    "badge": null,
-    "specs": [
-      {
-        "k": "Compatibilidad",
-        "v": "EJEAS V4PLUS, V6 PRO+"
-      },
-      {
-        "k": "Conexión",
-        "v": "USB tipo C"
-      },
-      {
-        "k": "Accesorios",
-        "v": "Clip, base opcional"
-      }
-    ],
-    "_src": {
-      "id": "1005008406444254",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005008406444254.html",
-      "capturado": "2026-10-01",
-      "prevRank": 5
-    }
-  },
-  {
-    "rank": 6,
-    "nombre": "Freedconn KY Pro intercomunicador Bluetooth para 6 motociclistas",
-    "descripcion_corta": "Intercomunicador Bluetooth para grupos de motociclistas con alcance de 1000 metros, impermeable y comunicación para hasta 6 usuarios.",
-    "por_que_comprarlo": [
-      "Alcance extendido de 1000 metros para comunicación en distancias largas",
-      "Compatible con grupos de 6 motociclistas simultáneamente",
-      "Diseño resistente al agua para uso en condiciones climáticas adversas"
-    ],
-    "precio_referencia": "$30–35",
-    "imagen": "/img/moto__comunicacion/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006861760459.html",
-    "badge": "Ticket alto",
-    "specs": [
-      {
-        "k": "Conexión",
-        "v": "Bluetooth 4.1"
-      },
-      {
-        "k": "Alcance",
-        "v": "1000 metros"
-      },
-      {
-        "k": "Impermeabilidad",
-        "v": "IP67"
-      }
-    ],
-    "_src": {
-      "id": "1005006861760459",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006861760459.html",
-      "capturado": "2026-10-01",
-      "prevRank": 7
-    }
-  },
-  {
-    "rank": 7,
-    "nombre": "Freedconn Casco Auriculares Bluetooth Grupo Intercomunicador…",
-    "descripcion_corta": "Freedconn Casco Auriculares Bluetooth Grupo Intercomunicador de motocicleta Auriculares FM Música Compartir Intercomunicador hasta 6 conductores T Com VB",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$28–35",
-    "imagen": "/img/moto__comunicacion/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006783033371.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005006783033371",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005006783033371.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 8,
     "nombre": "EJEAS V6 PRO+ intercomunicador Bluetooth para 6 motociclistas",
     "descripcion_corta": "Sistema de comunicación Bluetooth para casco que conecta hasta 6 motociclistas a 800 metros de distancia con protección impermeable.",
     "por_que_comprarlo": [
@@ -221,8 +8,8 @@
       "Conexión simultánea de hasta 6 dispositivos en el mismo grupo",
       "Certificación IP67 garantiza funcionamiento en lluvia y condiciones mojadas"
     ],
-    "precio_referencia": "$26–30",
-    "imagen": "/img/moto__comunicacion/08.webp",
+    "precio_referencia": "$22–26",
+    "imagen": "/img/moto__comunicacion/01.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006994248146.html",
     "badge": "El más vendido",
     "specs": [
@@ -244,67 +31,254 @@
       "orders": 10000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005006994248146.html",
-      "capturado": "2026-10-01",
-      "prevRank": 1
+      "capturado": "2026-11-01",
+      "prevRank": 8
     }
   },
   {
-    "rank": 9,
-    "nombre": "Auriculares Intrauditivos con Interfaz Tipo-C para Árbitros",
-    "descripcion_corta": "Auriculares Intrauditivos con Interfaz Tipo-C para Árbitros, Compatibles con Cascos de Motocicleta EJEAS V6 Pro+ /V4 Plus",
+    "rank": 2,
+    "nombre": "Auriculares Bluetooth para Casco de Motocicleta V5.3",
+    "descripcion_corta": "Auriculares Bluetooth para Casco de Motocicleta V5.3, Control por Voz, Llamadas Manos Libres Inalámbricas, Auriculares con IPx6, 1000 mAh y Luz Ambiental",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
+      "Calificación de 4.6/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$7–8",
+    "imagen": "/img/moto__comunicacion/02.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012199618686.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005012199618686",
+      "orders": 5000,
+      "rating": 4.6,
+      "url": "https://www.aliexpress.com/item/1005012199618686.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 3,
+    "nombre": "Auriculares Bluetooth 5 para casco",
+    "descripcion_corta": "Auriculares inalámbricos con Bluetooth 5.0 para recibir llamadas y música en moto.",
+    "por_que_comprarlo": [
+      "Precio accesible para entrada en comunicación móvil",
+      "Compatible con smartphones y sistemas de navegación",
+      "Fácil emparejamiento con dispositivos Bluetooth"
+    ],
+    "precio_referencia": "$6–7",
+    "imagen": "/img/moto__comunicacion/03.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006995179667.html",
+    "badge": "Mejor calidad-precio",
+    "specs": [
+      {
+        "k": "Conexión",
+        "v": "Bluetooth 5.0"
+      },
+      {
+        "k": "Alcance",
+        "v": "Hasta 10 metros"
+      },
+      {
+        "k": "Compatibilidad",
+        "v": "Smartphones y GPS"
+      }
+    ],
+    "_src": {
+      "id": "1005006995179667",
+      "orders": 10000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005006995179667.html",
+      "capturado": "2026-11-01",
+      "prevRank": 2
+    }
+  },
+  {
+    "rank": 4,
+    "nombre": "Conector hembra de 3",
+    "descripcion_corta": "Conector hembra de 3,5mm a hembra de 3,5mm, adaptador de Audio estéreo, Conector de auriculares, adaptador de extensión",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (751 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–2",
+    "imagen": "/img/moto__comunicacion/04.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005200914015.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005005200914015",
+      "orders": 751,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005005200914015.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 5,
+    "nombre": "Auriculares BT para Casco de Motocicleta",
+    "descripcion_corta": "Auriculares BT para Casco de Motocicleta, Kit de Llamadas Manos Libres Inalámbrico, Estéreo, Anti-interferencias, Reproductor de Música Impermeable",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (984 vendidos).",
+      "Calificación de 4.4/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$14–16",
+    "imagen": "/img/moto__comunicacion/05.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005046512182.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005005046512182",
+      "orders": 984,
+      "rating": 4.4,
+      "url": "https://www.aliexpress.com/item/1005005046512182.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 6,
+    "nombre": "Freedconn-intercomunicador con Bluetooth para casco de…",
+    "descripcion_corta": "Freedconn-intercomunicador con Bluetooth para casco de motocicleta, interfono de comunicación inalámbrica BT 5,0, compartir música, 6 conductores, FM, SC",
     "por_que_comprarlo": [
       "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–5",
-    "imagen": "/img/moto__comunicacion/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008909003286.html",
+    "precio_referencia": "$25–29",
+    "imagen": "/img/moto__comunicacion/06.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006994757628.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005008909003286",
+      "id": "1005006994757628",
       "orders": 5000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005008909003286.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005006994757628.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
-    "rank": 10,
-    "nombre": "Clip de montaje adhesivo para auriculares EJEAS",
-    "descripcion_corta": "Base de cinta adhesiva doble cara para fijar auriculares intercomunicadores en el interior del casco.",
+    "rank": 7,
+    "nombre": "Freedconn KY Pro intercomunicador Bluetooth para 6 motociclistas",
+    "descripcion_corta": "Intercomunicador Bluetooth para grupos de motociclistas con alcance de 1000 metros, impermeable y comunicación para hasta 6 usuarios.",
     "por_que_comprarlo": [
-      "Instalación sin herramientas ni daños permanentes en el casco",
-      "Compatible con modelos EJEAS V4 Plus, V6 Pro+, Q7, V7 y Q8",
-      "Adhesivo resistente que mantiene el auricular firme durante la conducción"
+      "Alcance extendido de 1000 metros para comunicación en distancias largas",
+      "Compatible con grupos de 6 motociclistas simultáneamente",
+      "Diseño resistente al agua para uso en condiciones climáticas adversas"
     ],
-    "precio_referencia": "$3–4",
-    "imagen": "/img/moto__comunicacion/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007805454956.html",
-    "badge": "Mejor calidad-precio",
+    "precio_referencia": "$30–35",
+    "imagen": "/img/moto__comunicacion/07.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006861760459.html",
+    "badge": "Ticket alto",
     "specs": [
       {
-        "k": "Material",
-        "v": "Cinta adhesiva doble cara"
+        "k": "Conexión",
+        "v": "Bluetooth 4.1"
       },
       {
-        "k": "Compatibilidad",
-        "v": "EJEAS V4, V6, Q7, V7, Q8"
+        "k": "Alcance",
+        "v": "1000 metros"
       },
       {
-        "k": "Instalación",
-        "v": "Sin herramientas"
+        "k": "Impermeabilidad",
+        "v": "IP67"
       }
     ],
     "_src": {
-      "id": "1005007805454956",
-      "orders": 3000,
+      "id": "1005006861760459",
+      "orders": 5000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007805454956.html",
-      "capturado": "2026-10-01",
-      "prevRank": 10
+      "url": "https://www.aliexpress.com/item/1005006861760459.html",
+      "capturado": "2026-11-01",
+      "prevRank": 6
+    }
+  },
+  {
+    "rank": 8,
+    "nombre": "Freedconn-intercomunicador FG para casco de motocicleta",
+    "descripcion_corta": "Freedconn-intercomunicador FG para casco de motocicleta, interfono con Bluetooth 1000M, BT5.0, comunicador para 10 conductores, Radio FM impermeable, músic",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (987 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$22–26",
+    "imagen": "/img/moto__comunicacion/08.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007171315419.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005007171315419",
+      "orders": 987,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005007171315419.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 9,
+    "nombre": "Auriculares repuesto EJEAS V4PLUS/V6 PRO con USB tipo C",
+    "descripcion_corta": "Auriculares de reemplazo originales para sistemas EJEAS con conector USB tipo C, incluye clip de montaje y opciones de base.",
+    "por_que_comprarlo": [
+      "Compatibilidad garantizada con sistemas EJEAS V4PLUS y V6 PRO",
+      "Conector USB tipo C moderno para carga rápida y duradera",
+      "Incluye accesorios de montaje para instalación flexible"
+    ],
+    "precio_referencia": "$4–6",
+    "imagen": "/img/moto__comunicacion/09.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008406444254.html",
+    "badge": null,
+    "specs": [
+      {
+        "k": "Compatibilidad",
+        "v": "EJEAS V4PLUS, V6 PRO+"
+      },
+      {
+        "k": "Conexión",
+        "v": "USB tipo C"
+      },
+      {
+        "k": "Accesorios",
+        "v": "Clip, base opcional"
+      }
+    ],
+    "_src": {
+      "id": "1005008406444254",
+      "orders": 10000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005008406444254.html",
+      "capturado": "2026-11-01",
+      "prevRank": 5
+    }
+  },
+  {
+    "rank": 10,
+    "nombre": "Soporte de pared para casco de motocicleta",
+    "descripcion_corta": "Soporte de pared para casco de motocicleta, gancho resistente para colgar cascos, abrigos, sombreros y llaves, ahorro de espacio para garaje y hogar, 1/2/4",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–2",
+    "imagen": "/img/moto__comunicacion/10.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007634882689.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005007634882689",
+      "orders": 10000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005007634882689.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   }
 ]

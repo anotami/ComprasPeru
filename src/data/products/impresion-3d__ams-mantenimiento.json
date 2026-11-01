@@ -1,42 +1,6 @@
 [
   {
     "rank": 1,
-    "nombre": "AMS Lite concentrador de filamento",
-    "descripcion_corta": "Unidad de carga automática de cinco filamentos para impresoras A1 y A1 mini, expande capacidad de material.",
-    "por_que_comprarlo": [
-      "Carga automática de hasta 5 filamentos simultáneamente sin intervención manual",
-      "Compatible nativamente con A1 y A1 mini sin adaptadores adicionales",
-      "Precio accesible ($3-5) para expandir capacidad de impresión multicolor"
-    ],
-    "precio_referencia": "$3–5",
-    "imagen": "/img/impresion-3d__ams-mantenimiento/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008840945132.html",
-    "badge": "El más vendido",
-    "specs": [
-      {
-        "k": "Compatibilidad",
-        "v": "Bambu Lab A1 / A1 mini"
-      },
-      {
-        "k": "Filamentos",
-        "v": "5 carretes"
-      },
-      {
-        "k": "Tipo",
-        "v": "Cargador automático"
-      }
-    ],
-    "_src": {
-      "id": "1005008840945132",
-      "orders": 4000,
-      "rating": 4.6,
-      "url": "https://www.aliexpress.com/item/1005008840945132.html",
-      "capturado": "2026-10-01",
-      "prevRank": 1
-    }
-  },
-  {
-    "rank": 2,
     "nombre": "Tubo PTFE Bowden 1.75mm extrusora",
     "descripcion_corta": "Conducto de teflón de reemplazo para la ruta de filamento en extrusoras Bowden de impresoras Bambu Lab.",
     "por_que_comprarlo": [
@@ -44,8 +8,8 @@
       "Compatible con series P1P, AMS y A1 mini con instalación directa",
       "Rating máximo (4.9) y altísimo volumen de ventas (10.000+) valida calidad"
     ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/impresion-3d__ams-mantenimiento/02.webp",
+    "precio_referencia": "$2–4",
+    "imagen": "/img/impresion-3d__ams-mantenimiento/01.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006966620068.html",
     "badge": null,
     "specs": [
@@ -67,8 +31,31 @@
       "orders": 10000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005006966620068.html",
-      "capturado": "2026-10-01",
+      "capturado": "2026-11-01",
       "prevRank": 2
+    }
+  },
+  {
+    "rank": 2,
+    "nombre": "Para Bambu Lab Ptfe tubo 2 5mm 4mm P1S P1P AMS A1 Mini…",
+    "descripcion_corta": "Para Bambu Lab Ptfe tubo 2 5mm 4mm P1S P1P AMS A1 Mini impresora 3D Teflonto Pipe X1C Bambulab Ptfe conector blanco gris AMS LITE",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (633 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/impresion-3d__ams-mantenimiento/02.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007280232776.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005007280232776",
+      "orders": 633,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005007280232776.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
@@ -90,184 +77,145 @@
       "orders": 4000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005011587313216.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "capturado": "2026-11-01",
+      "prevRank": 3
     }
   },
   {
     "rank": 4,
-    "nombre": "Lubricante alta temperatura extrusora",
-    "descripcion_corta": "Grasa sintética para engranajes, rodamientos y poleas de impresoras 3D, soporta temperaturas elevadas.",
+    "nombre": "Grasa Premium para impresora 3D de PTFE para tornillos y…",
+    "descripcion_corta": "Grasa Premium para impresora 3D de PTFE para tornillos y rieles del eje Z, lubricante con reducción de ruido para Ender 3, Bambu Lab, Prusa, Voron-400g",
     "por_que_comprarlo": [
-      "Fórmula Super Lube resistente hasta altas temperaturas de operación",
-      "Aplicable en múltiples puntos: engranajes de extrusora, rodamientos, poleas",
-      "Rating perfecto (4.9) con 10.000+ ventas confirma durabilidad y eficacia"
+      "Está entre lo más pedido de su categoría en AliExpress (939 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__ams-mantenimiento/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010089185383.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012013928750.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Tipo",
-        "v": "Grasa sintética"
-      },
-      {
-        "k": "Rango temperatura",
-        "v": "Según modelo"
-      },
-      {
-        "k": "Aplicación",
-        "v": "Engranajes, rodamientos, poleas"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005010089185383",
-      "orders": 10000,
+      "id": "1005012013928750",
+      "orders": 939,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005010089185383.html",
-      "capturado": "2026-10-01",
-      "prevRank": 4
+      "url": "https://www.aliexpress.com/item/1005012013928750.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 5,
-    "nombre": "Juego 10 cepillos limpieza con aguja acero",
-    "descripcion_corta": "Cepillos de limpieza con punta de acero inoxidable para remover residuos de boquillas y cabezales de impresora.",
+    "nombre": "Boquilla de piezas para limpiadores de vapor",
+    "descripcion_corta": "Boquilla de piezas para limpiadores de vapor, cepillo de cobre y nailon para aspiradora Karcher SG-42 SG-44 SC1 SC2 SC3 SC4, herramientas de limpieza del h",
     "por_que_comprarlo": [
-      "Aguja de acero inoxidable evita deformación al limpiar boquillas obstruidas",
-      "Compatible con múltiples tamaños de boquillas y cabezales de ducha",
-      "Precio accesible para mantenimiento preventivo regular"
+      "Está entre lo más pedido de su categoría en AliExpress (954 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–4",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__ams-mantenimiento/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008394277908.html",
-    "badge": "El más vendido",
-    "specs": [
-      {
-        "k": "Material punta",
-        "v": "Acero inoxidable"
-      },
-      {
-        "k": "Cantidad",
-        "v": "10 unidades"
-      },
-      {
-        "k": "Compatibilidad",
-        "v": "Múltiples tamaños"
-      }
-    ],
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009145184580.html",
+    "badge": null,
+    "specs": [],
     "_src": {
-      "id": "1005008394277908",
-      "orders": 50000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005008394277908.html",
-      "capturado": "2026-10-01",
-      "prevRank": 5
+      "id": "1005009145184580",
+      "orders": 954,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005009145184580.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 6,
-    "nombre": "Creality-secador de filamentos",
-    "descripcion_corta": "Creality-secador de filamentos, ventilador mejorado, caja seca de filamentos, 1KG, PLA, PETG, ABS, TPU, caja de almacenamiento deshidratador, soporte de ca",
+    "nombre": "Caja secadora de filamentos para impresora 3D",
+    "descripcion_corta": "Caja secadora de filamentos para impresora 3D, sellado de filamentos PLA ABS PETG, monitoreo en tiempo Real resistente a la humedad",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (920 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$60–70",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__ams-mantenimiento/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007805487684.html",
-    "badge": "Ticket alto",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009522494380.html",
+    "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005007805487684",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007805487684.html",
-      "capturado": "2026-10-01",
+      "id": "1005009522494380",
+      "orders": 920,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005009522494380.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 7,
-    "nombre": "50-100 Uds. Conector de pesca giratorio Pin rodamiento…",
-    "descripcion_corta": "50-100 Uds. Conector de pesca giratorio Pin rodamiento giratorio Snap Fastlock Clips anzuelo accesorios de aparejos de pesca",
+    "nombre": "Soporte de exhibición eléctrico rotatorio de 3 velocidades",
+    "descripcion_corta": "Soporte de exhibición eléctrico rotatorio de 3 velocidades, espejo giratorio de 360 grados, soporte para joyería, batería/alimentación USB para fotografía",
     "por_que_comprarlo": [
       "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–5",
+    "precio_referencia": "$10–11",
     "imagen": "/img/impresion-3d__ams-mantenimiento/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009121232180.html",
-    "badge": null,
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008248083667.html",
+    "badge": "Ticket alto",
     "specs": [],
     "_src": {
-      "id": "1005009121232180",
+      "id": "1005008248083667",
       "orders": 10000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005009121232180.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005008248083667.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 8,
-    "nombre": "Sensor de filamento A1 con FPC",
-    "descripcion_corta": "Sensor de detección para placa de alimentación A1/A1 mini con cable de cinta FPC integrado.",
+    "nombre": "Para Bambu Lab A1 A1mini Hotend extrusora Sensor de filamento…",
+    "descripcion_corta": "Para Bambu Lab A1 A1mini Hotend extrusora Sensor de filamento tablero de interruptor Hall para Bambulab A1 accesorios piezas de impresora 3D",
     "por_que_comprarlo": [
-      "Reemplazo oficial para placa de alimentación de A1 y A1 mini",
-      "Cable FPC de cinta minimiza conexiones sueltas comparado con conectores",
-      "Rating excepcional (4.9) en 3.000+ compras valida compatibilidad exacta"
+      "Está entre lo más pedido de su categoría en AliExpress (984 vendidos).",
+      "Calificación de 5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–4",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__ams-mantenimiento/08.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012049663334.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009445660603.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Compatibilidad",
-        "v": "Bambu Lab A1/A1 mini"
-      },
-      {
-        "k": "Conexión",
-        "v": "Cable FPC cinta"
-      },
-      {
-        "k": "Función",
-        "v": "Detección filamento"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005012049663334",
-      "orders": 3000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005012049663334.html",
-      "capturado": "2026-10-01",
-      "prevRank": 8
+      "id": "1005009445660603",
+      "orders": 984,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005009445660603.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 9,
-    "nombre": "Juego de Llaves Allen Hexagonales LAOA Mini de 7 Piezas",
-    "descripcion_corta": "Juego de Llaves Allen Hexagonales LAOA Mini de 7 Piezas, Destornilladores de 0.7/0.9/1.3/1.5/2/2.5/3mm",
+    "nombre": "GREENERY Greenener-llave de arcoíris extendida",
+    "descripcion_corta": "GREENERY Greenener-llave de arcoíris extendida, juego de llaves Allen, llave hexagonal, herramienta de brazo corto multifuncional, herramienta de llave Uni",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (1.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–4",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__ams-mantenimiento/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007010140425.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009072132911.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005007010140425",
-      "orders": 1000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007010140425.html",
-      "capturado": "2026-10-01",
+      "id": "1005009072132911",
+      "orders": 5000,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005009072132911.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
@@ -280,18 +228,18 @@
       "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$5–6",
+    "precio_referencia": "$7–8",
     "imagen": "/img/impresion-3d__ams-mantenimiento/10.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013177334886.html",
     "badge": null,
     "specs": [],
     "_src": {
       "id": "1005013177334886",
-      "orders": 9,
+      "orders": 24,
       "rating": 5,
       "url": "https://www.aliexpress.com/item/1005013177334886.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "capturado": "2026-11-01",
+      "prevRank": 10
     }
   }
 ]

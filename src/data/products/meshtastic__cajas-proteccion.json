@@ -1,106 +1,93 @@
 [
   {
     "rank": 1,
-    "nombre": "Caja de proyecto de plástico ABS",
-    "descripcion_corta": "Caja de proyecto de plástico ABS, carcasa negra impermeable para instrumentos, caja de almacenamiento, cajas electrónicas para el hogar",
+    "nombre": "Caja de Proyectos de Plástico ABS Impermeable para…",
+    "descripcion_corta": "Caja de Proyectos de Plástico ABS Impermeable para Suministros Electrónicos, Caja de Almacenamiento, Carcasa para Instrumentos, Cajas de Protección",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (50.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$2–4",
+    "imagen": "/img/meshtastic__cajas-proteccion/01.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007345349210.html",
+    "badge": "El más vendido",
+    "specs": [],
+    "_src": {
+      "id": "1005007345349210",
+      "orders": 50000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005007345349210.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 2,
+    "nombre": "Caja Organizadora de Plástico Transparente para Componentes…",
+    "descripcion_corta": "Caja Organizadora de Plástico Transparente para Componentes Electrónicos, Tornillos Pequeños, Estuche de Almacenamiento Transparente para Piezas BGA con Ta",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (982 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/meshtastic__cajas-proteccion/02.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010285435623.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005010285435623",
+      "orders": 982,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005010285435623.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 3,
+    "nombre": "Antena LORA de largo alcance de 868MHz",
+    "descripcion_corta": "Antena LORA de largo alcance de 868MHz, antena omnidireccional NB IoT de 915MHz con conector tipo N para nodo solar/repetidores/dispositivos Meshtastic Sli",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (835 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$9–10",
+    "imagen": "/img/meshtastic__cajas-proteccion/03.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009304443791.html",
+    "badge": "Ticket alto",
+    "specs": [],
+    "_src": {
+      "id": "1005009304443791",
+      "orders": 835,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005009304443791.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 4,
+    "nombre": "10-200 unidades de juntas de silicona a prueba de fugas para…",
+    "descripcion_corta": "10-200 unidades de juntas de silicona a prueba de fugas para grifos, válvulas, tuberías roscadas y mangueras, arandelas de sellado para tapones de fontaner",
     "por_que_comprarlo": [
       "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__cajas-proteccion/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005002656792622.html",
+    "imagen": "/img/meshtastic__cajas-proteccion/04.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006982644933.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005002656792622",
+      "id": "1005006982644933",
       "orders": 10000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005002656792622.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 2,
-    "nombre": "Caja Transparente para Disco Duro",
-    "descripcion_corta": "Caja Transparente para Disco Duro, Carcasa para HDD de 2.5 Pulgadas, Adaptador SSD SATA a USB 2.0 Tipo-C, Caja Externa Portátil para Disco Duro, Sin Herram",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (50.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$3–4",
-    "imagen": "/img/meshtastic__cajas-proteccion/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007038168262.html",
-    "badge": "El más vendido",
-    "specs": [],
-    "_src": {
-      "id": "1005007038168262",
-      "orders": 50000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007038168262.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 3,
-    "nombre": "Antena LoRa omnidireccional 868/915 MHz",
-    "descripcion_corta": "Antena LoRa de largo alcance omnidireccional con conector tipo N para dispositivos Meshtastic y nodos solares.",
-    "por_que_comprarlo": [
-      "Compatible con frecuencias 868 MHz y 915 MHz para diferentes regiones geográficas",
-      "Diseño omnidireccional maximiza alcance y cobertura en redes Meshtastic",
-      "Conector tipo N estándar permite instalación en repetidores y dispositivos solares"
-    ],
-    "precio_referencia": "$4–5",
-    "imagen": "/img/meshtastic__cajas-proteccion/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009210548173.html",
-    "badge": null,
-    "specs": [
-      {
-        "k": "Frecuencia",
-        "v": "868 / 915 MHz"
-      },
-      {
-        "k": "Tipo",
-        "v": "Omnidireccional LoRa"
-      },
-      {
-        "k": "Conector",
-        "v": "Tipo N"
-      }
-    ],
-    "_src": {
-      "id": "1005009210548173",
-      "orders": 3000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005009210548173.html",
-      "capturado": "2026-10-01",
-      "prevRank": 3
-    }
-  },
-  {
-    "rank": 4,
-    "nombre": "10/50 Uds junta de anillo de silicona de grado alimenticio…",
-    "descripcion_corta": "10/50 Uds junta de anillo de silicona de grado alimenticio blanco CS 2mm OD 5 ~ 100mm arandela impermeable goma VMQ juntas tóricas anillo de silicona",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (muchas ventas).",
-      "Vendedor con buena reputación.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$3–4",
-    "imagen": "/img/meshtastic__cajas-proteccion/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005004848934548.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005004848934548",
-      "orders": 0,
-      "rating": 0,
-      "url": "https://www.aliexpress.com/item/1005004848934548.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005006982644933.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
@@ -136,112 +123,99 @@
       "orders": 50000,
       "rating": 4.8,
       "url": "https://www.aliexpress.com/item/1005005204654201.html",
-      "capturado": "2026-10-01",
+      "capturado": "2026-11-01",
       "prevRank": 5
     }
   },
   {
     "rank": 6,
-    "nombre": "Caja de conexiones de proyecto para Cable eléctrico",
-    "descripcion_corta": "Caja de conexiones de proyecto para Cable eléctrico, caja de cables sellada IP67 para exteriores, cajas electrónicas impermeables de 115x90x55mm",
+    "nombre": "Funda protectora de tarjetas graduadas de aleación de…",
+    "descripcion_corta": "Funda protectora de tarjetas graduadas de aleación de aluminio para losa de PSA/CGC, caja de soporte de pantalla magnética para tarjetas comerciales resist",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__cajas-proteccion/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005003422066803.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008071642398.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005003422066803",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005003422066803.html",
-      "capturado": "2026-10-01",
+      "id": "1005008071642398",
+      "orders": 10000,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005008071642398.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 7,
-    "nombre": "Eplus-abrazadera de banda en V de acero inoxidable 304 para coche",
-    "descripcion_corta": "Eplus-abrazadera de banda en V de acero inoxidable 304 para coche, kit de abrazadera de tubo de escape Turbo, brida macho y hembra, Universal",
+    "nombre": "Asiento con brida de acero inoxidable de 38/51mm",
+    "descripcion_corta": "Asiento con brida de acero inoxidable de 38/51mm, rieles para colgar armario, riel de pared, conexión redonda, soporte de brida, Hardware de fijación para ",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (4.000+ vendidos).",
+      "Está entre lo más pedido de su categoría en AliExpress (956 vendidos).",
       "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$16–19",
+    "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__cajas-proteccion/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005487040971.html",
-    "badge": "Ticket alto",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009400512911.html",
+    "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005005487040971",
-      "orders": 4000,
+      "id": "1005009400512911",
+      "orders": 956,
       "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005005487040971.html",
-      "capturado": "2026-10-01",
+      "url": "https://www.aliexpress.com/item/1005009400512911.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 8,
-    "nombre": "Prensaestopas impermeable acero inoxidable",
-    "descripcion_corta": "Prensaestopas metálico IP68 en acero inoxidable 304 para sellado de cables con junta de fijación.",
+    "nombre": "1 pieza IP68 prensaestopas de Metal impermeables PG7 M20…",
+    "descripcion_corta": "1 pieza IP68 prensaestopas de Metal impermeables PG7 M20 prensaestopas métricas de latón niquelado PG9 PG16 juntas de sellado de fijación de Cable M12 M16",
     "por_que_comprarlo": [
-      "Certificación IP68 asegura máxima hermeticidad en ambientes sumergibles",
-      "Acero inoxidable 304 resiste corrosión y aplicaciones industriales exigentes",
-      "Disponible en múltiples tamaños (PG7, PG9, M12, M16, M20) para diferentes cables"
+      "Está entre lo más pedido de su categoría en AliExpress (810 vendidos).",
+      "Calificación de 5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__cajas-proteccion/08.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005004100858797.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001952576665.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Material",
-        "v": "Acero inoxidable 304"
-      },
-      {
-        "k": "Protección",
-        "v": "IP68"
-      },
-      {
-        "k": "Tamaños",
-        "v": "PG7 a M20"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005004100858797",
-      "orders": 3000,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005004100858797.html",
-      "capturado": "2026-10-01",
-      "prevRank": 8
+      "id": "1005001952576665",
+      "orders": 810,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005001952576665.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 9,
-    "nombre": "Caja de Distribución Impermeable IP65",
-    "descripcion_corta": "Caja de Distribución Impermeable IP65, Caja de Montaje Superficial y Empotrado para Disyuntores, Caja de Conexiones Eléctricas de Plástico con Riel DIN",
+    "nombre": "Módulo de aislamiento de barrera de seguridad de carcasa…",
+    "descripcion_corta": "Módulo de aislamiento de barrera de seguridad de carcasa eléctrica PLC de carril DIN carcasa de plástico 3-49 82x54x32mm caja de proyecto caja de Control I",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (816 vendidos).",
+      "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$5–6",
+    "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__cajas-proteccion/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010044179347.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005405921351.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005010044179347",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005010044179347.html",
-      "capturado": "2026-10-01",
+      "id": "1005005405921351",
+      "orders": 816,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005005405921351.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
@@ -254,7 +228,7 @@
       "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$3–5",
     "imagen": "/img/meshtastic__cajas-proteccion/10.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005867027014.html",
     "badge": null,
@@ -264,8 +238,8 @@
       "orders": 10000,
       "rating": 4.8,
       "url": "https://www.aliexpress.com/item/1005005867027014.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "capturado": "2026-11-01",
+      "prevRank": 10
     }
   }
 ]

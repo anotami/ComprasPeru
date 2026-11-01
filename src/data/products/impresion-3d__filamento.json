@@ -1,147 +1,29 @@
 [
   {
     "rank": 1,
-    "nombre": "Lápiz de impresión 3D",
-    "descripcion_corta": "Herramienta de dibujo 3D portátil para crear estructuras y diseños en el aire sin necesidad de impresora.",
+    "nombre": "Filamento PLA 3D ESUN",
+    "descripcion_corta": "Filamento PLA 3D ESUN, Filamento PLA Básico para Impresora 3D Bambu Lab, 1KG 1.75MM, PLA Mejorado para Arte DIY, Filamento PLA-Básico de Impresión 3D Rápid",
     "por_que_comprarlo": [
-      "Permite dibujar en 3D de forma inmediata y portátil",
-      "Compatible con filamento estándar de impresoras 3D",
-      "Ideal para prototipos rápidos y proyectos educativos"
+      "Está entre lo más pedido de su categoría en AliExpress (836 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$3–4",
+    "precio_referencia": "$16–18",
     "imagen": "/img/impresion-3d__filamento/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007171187424.html",
-    "badge": "El más vendido",
-    "specs": [
-      {
-        "k": "Material compatible",
-        "v": "PLA, ABS, filamento estándar"
-      },
-      {
-        "k": "Temperatura de operación",
-        "v": "180–220 °C según material"
-      },
-      {
-        "k": "Peso",
-        "v": "80–150 g"
-      }
-    ],
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006996715717.html",
+    "badge": null,
+    "specs": [],
     "_src": {
-      "id": "1005007171187424",
-      "orders": 10000,
+      "id": "1005006996715717",
+      "orders": 836,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005007171187424.html",
-      "capturado": "2026-10-01",
-      "prevRank": 9
+      "url": "https://www.aliexpress.com/item/1005006996715717.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
     "rank": 2,
-    "nombre": "Bolsa para Filamento 3D",
-    "descripcion_corta": "Bolsa para Filamento 3D, Bolsa de Almacenamiento de Filamento Negra, Bolsa de Vacío para PLA, ABS, PETG, Bolsas de Sellado Resistentes a la Humedad, Mantie",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (982 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$4–5",
-    "imagen": "/img/impresion-3d__filamento/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010308747210.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005010308747210",
-      "orders": 982,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005010308747210.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 3,
-    "nombre": "Bolsa de almacenamiento de filamentos para impresora 3D",
-    "descripcion_corta": "Bolsa de almacenamiento de filamentos para impresora 3D, bolsa de vacío PLA ABS PETG, secadora, bolsas de sellado resistentes a la humedad, mantiene el fil",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$2–4",
-    "imagen": "/img/impresion-3d__filamento/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007939312213.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005007939312213",
-      "orders": 10000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005007939312213.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 4,
-    "nombre": "Bolsas de Almacenamiento al Vacío para Filamento de Impresora…",
-    "descripcion_corta": "Bolsas de Almacenamiento al Vacío para Filamento de Impresora 3D PLA ABS TPU PETG de 1 kg, Mantienen el Material Seco, Evitan la Humedad, Bolsa Protectora ",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/impresion-3d__filamento/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007984157055.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005007984157055",
-      "orders": 10000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005007984157055.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 5,
-    "nombre": "Filamento PLA para Bolígrafo 3D",
-    "descripcion_corta": "Recambios de filamento PLA 1.75mm en múltiples colores para bolígrafos 3D, paquete económico de 3-32 colores.",
-    "por_que_comprarlo": [
-      "Precio muy accesible para uso experimental o educativo",
-      "Disponible en sets de 10, 15 o 32 colores diferentes",
-      "Longitud total de 96-320 pies según presentación elegida"
-    ],
-    "precio_referencia": "$5–7",
-    "imagen": "/img/impresion-3d__filamento/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006912448404.html",
-    "badge": "Mejor calidad-precio",
-    "specs": [
-      {
-        "k": "Material",
-        "v": "PLA"
-      },
-      {
-        "k": "Diámetro",
-        "v": "1.75 mm"
-      },
-      {
-        "k": "Colores",
-        "v": "10 a 32 opciones"
-      }
-    ],
-    "_src": {
-      "id": "1005006912448404",
-      "orders": 10000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005006912448404.html",
-      "capturado": "2026-10-01",
-      "prevRank": 10
-    }
-  },
-  {
-    "rank": 6,
     "nombre": "Nivel de entrada de impresora 3D EasyThreed compatible con…",
     "descripcion_corta": "Nivel de entrada de impresora 3D EasyThreed compatible con filamento PLA TPU de 1,75 mm incluye adaptador de corriente.",
     "por_que_comprarlo": [
@@ -149,8 +31,8 @@
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$75–90",
-    "imagen": "/img/impresion-3d__filamento/06.webp",
+    "precio_referencia": "$65–75",
+    "imagen": "/img/impresion-3d__filamento/02.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008429979494.html",
     "badge": "Ticket alto",
     "specs": [],
@@ -159,44 +41,123 @@
       "orders": 10000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005008429979494.html",
-      "capturado": "2026-10-01",
+      "capturado": "2026-11-01",
+      "prevRank": 6
+    }
+  },
+  {
+    "rank": 3,
+    "nombre": "ERYONE PLA Filamento Premium mate Impresión 3D",
+    "descripcion_corta": "ERYONE PLA Filamento Premium mate Impresión 3D, multicolor disponible, gran venta 1 kg de filamento mate pla, nuevo estilo, 1 kg/carrete",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (762 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$40–50",
+    "imagen": "/img/impresion-3d__filamento/03.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005268622719.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005005268622719",
+      "orders": 762,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005005268622719.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 4,
+    "nombre": "Filamento oficial de impresora 3D Creality 1",
+    "descripcion_corta": "Filamento oficial de impresora 3D Creality 1,75 mm 1,0 kg PLA/PETG/ABS/TPU Materiales de impresión 3D Colores múltiples para opcionales",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (553 vendidos).",
+      "Calificación de 4.5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$35–40",
+    "imagen": "/img/impresion-3d__filamento/04.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007337205032.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005007337205032",
+      "orders": 553,
+      "rating": 4.5,
+      "url": "https://www.aliexpress.com/item/1005007337205032.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 5,
+    "nombre": "250g Filamento PLA Seda Arcoíris 1.75mm",
+    "descripcion_corta": "250g Filamento PLA Seda Arcoíris 1.75mm - PLA Brillante Degradado para Impresora 3D - Compatible con la Mayoría de Impresoras (Negro/Rojo/Morado)",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (984 vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$15–17",
+    "imagen": "/img/impresion-3d__filamento/05.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008826778820.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005008826778820",
+      "orders": 984,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005008826778820.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 6,
+    "nombre": "Filamento para Impresora 3D de 1.75mm",
+    "descripcion_corta": "Filamento para Impresora 3D de 1.75mm, PLA, Morado, 250g, Verde, Rojo, Negro, Azul, Gris, en Envase al Vacío, para Impresión 3D",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (872 vendidos).",
+      "Calificación de 4.5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$14–17",
+    "imagen": "/img/impresion-3d__filamento/06.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006822483046.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005006822483046",
+      "orders": 872,
+      "rating": 4.5,
+      "url": "https://www.aliexpress.com/item/1005006822483046.html",
+      "capturado": "2026-11-01",
       "prevRank": null
     }
   },
   {
     "rank": 7,
-    "nombre": "ESUN PLA Basic Alta Velocidad 1 kg",
-    "descripcion_corta": "Filamento PLA de alta velocidad compatible con Bambu Lab, bobina 1kg optimizado para impresión rápida.",
+    "nombre": "Filamento de bolígrafo 3D",
+    "descripcion_corta": "Filamento de bolígrafo 3D, 5M, plástico Pla, 1,75 Mm, seda, doble mate, fibra de carbono, mármol, madera, brillo, blanco, negro, rojo, verde, azul, morado,",
     "por_que_comprarlo": [
-      "Especialmente optimizado para impresoras Bambu Lab A1",
-      "Formulación de alta velocidad que reduce tiempos de impresión",
-      "Calidad básica confiable con buena consistencia dimensional"
+      "Está entre lo más pedido de su categoría en AliExpress (577 vendidos).",
+      "Calificación de 5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$25–29",
+    "precio_referencia": "$1–3",
     "imagen": "/img/impresion-3d__filamento/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006777858861.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006401156698.html",
     "badge": null,
-    "specs": [
-      {
-        "k": "Material",
-        "v": "PLA Basic"
-      },
-      {
-        "k": "Diámetro",
-        "v": "1.75 mm"
-      },
-      {
-        "k": "Peso",
-        "v": "1 kg"
-      }
-    ],
+    "specs": [],
     "_src": {
-      "id": "1005006777858861",
-      "orders": 4000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005006777858861.html",
-      "capturado": "2026-10-01",
-      "prevRank": 8
+      "id": "1005006401156698",
+      "orders": 577,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005006401156698.html",
+      "capturado": "2026-11-01",
+      "prevRank": null
     }
   },
   {
@@ -218,8 +179,8 @@
       "orders": 2000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005008233549222.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "capturado": "2026-11-01",
+      "prevRank": 8
     }
   },
   {
@@ -231,7 +192,7 @@
       "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$26–30",
+    "precio_referencia": "$25–29",
     "imagen": "/img/impresion-3d__filamento/09.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001298882187.html",
     "badge": null,
@@ -239,33 +200,46 @@
     "_src": {
       "id": "1005001298882187",
       "orders": 5000,
-      "rating": 4.8,
+      "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005001298882187.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "capturado": "2026-11-01",
+      "prevRank": 9
     }
   },
   {
     "rank": 10,
-    "nombre": "Lápiz de Impresión 3D",
-    "descripcion_corta": "Lápiz de Impresión 3D, Filamento PLA 3D de 1.75mm, 32 Colores con Varias Combinaciones de Set a Elegir para Material de Lápiz 3D",
+    "nombre": "Lápiz de impresión 3D",
+    "descripcion_corta": "Herramienta de dibujo 3D portátil para crear estructuras y diseños en el aire sin necesidad de impresora.",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (3.000+ vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+      "Permite dibujar en 3D de forma inmediata y portátil",
+      "Compatible con filamento estándar de impresoras 3D",
+      "Ideal para prototipos rápidos y proyectos educativos"
     ],
-    "precio_referencia": "$4–5",
+    "precio_referencia": "$3–5",
     "imagen": "/img/impresion-3d__filamento/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010746472182.html",
-    "badge": null,
-    "specs": [],
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007171187424.html",
+    "badge": "El más vendido",
+    "specs": [
+      {
+        "k": "Material compatible",
+        "v": "PLA, ABS, filamento estándar"
+      },
+      {
+        "k": "Temperatura de operación",
+        "v": "180–220 °C según material"
+      },
+      {
+        "k": "Peso",
+        "v": "80–150 g"
+      }
+    ],
     "_src": {
-      "id": "1005010746472182",
-      "orders": 3000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005010746472182.html",
-      "capturado": "2026-10-01",
-      "prevRank": null
+      "id": "1005007171187424",
+      "orders": 10000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005007171187424.html",
+      "capturado": "2026-11-01",
+      "prevRank": 1
     }
   }
 ]
