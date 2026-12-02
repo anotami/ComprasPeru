@@ -1,6 +1,29 @@
 [
   {
     "rank": 1,
+    "nombre": "Antena Heltec LoRa 868MHz 915MHz 3dBi 4dBi de Alta Ganancia",
+    "descripcion_corta": "Antena Heltec LoRa 868MHz 915MHz 3dBi 4dBi de Alta Ganancia, Tipo Whip, con Conector IPEX SMA para Meshtastic Meshcore V3 V4 T114",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (618 vendidos).",
+      "Calificación de 5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/meshtastic__antenas-rf/01.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005011793212855.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005011793212855",
+      "orders": 618,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005011793212855.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 2,
     "nombre": "Antena Flexible Nb-IoT/LORA para Módulo Inalámbrico UAV",
     "descripcion_corta": "Antena Flexible Nb-IoT/LORA para Módulo Inalámbrico UAV, Transmisión de Datos, 840-868-915-923-902-928MHz, Antena SMA Macho",
     "por_que_comprarlo": [
@@ -9,7 +32,7 @@
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$5–6",
-    "imagen": "/img/meshtastic__antenas-rf/01.webp",
+    "imagen": "/img/meshtastic__antenas-rf/02.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005004607615001.html",
     "badge": null,
     "specs": [],
@@ -18,222 +41,58 @@
       "orders": 5000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005004607615001.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 2,
-    "nombre": "Antena LoRa de 868 MHz WiFi 915 MHz Antena de largo alcance…",
-    "descripcion_corta": "Antena LoRa de 868 MHz WiFi 915 MHz Antena de largo alcance para 923 MHz RP SMA antena de minero de helio macho interior bajo SWR",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (811 vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$3–5",
-    "imagen": "/img/meshtastic__antenas-rf/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001885049899.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005001885049899",
-      "orders": 811,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005001885049899.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 1
     }
   },
   {
     "rank": 3,
-    "nombre": "Pigtail SMA a IPX RG178",
-    "descripcion_corta": "Cable adaptador de 1 metro RP-SMA hembra a U.fl IPX para conectar antenas externas.",
+    "nombre": "Antena aérea GSM 3dBi WiFi GSM",
+    "descripcion_corta": "Antena aérea GSM 3dBi WiFi GSM, enrutador inalámbrico hembra SMA + 15CM PCI U.FL IPX a Cable Pigtail hembra SIM800L SIM800C GPRS",
     "por_que_comprarlo": [
-      "Más de 10000 ventas: es el conector más popular del listado",
-      "Rating de 4.9 y precio muy bajo entre $1 y $3",
-      "Cable RG178 de baja pérdida ideal para conexiones RF"
+      "Está entre lo más pedido de su categoría en AliExpress (824 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__antenas-rf/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005073187553.html",
-    "badge": "Mejor calidad-precio",
-    "specs": [
-      {
-        "k": "Conectores",
-        "v": "RP-SMA hembra a U.fl IPX"
-      },
-      {
-        "k": "Cable",
-        "v": "RG178"
-      },
-      {
-        "k": "Largo aproximado",
-        "v": "1 metro"
-      }
-    ],
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005004223422962.html",
+    "badge": null,
+    "specs": [],
     "_src": {
-      "id": "1005005073187553",
-      "orders": 10000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005005073187553.html",
-      "capturado": "2026-11-01",
-      "prevRank": 3
+      "id": "1005004223422962",
+      "orders": 824,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005004223422962.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
     }
   },
   {
     "rank": 4,
-    "nombre": "Módulo Central BLE RAK Nordic NRF52840 para LoRaWAN con LoRa…",
-    "descripcion_corta": "Módulo Central BLE RAK Nordic NRF52840 para LoRaWAN con LoRa SX1262, RAK4631, RAK4631-R, RAKwireless",
+    "nombre": "Módulo SX1262 LoRa de alta precisión TCXO CDEBYTE E22-900M30S…",
+    "descripcion_corta": "Módulo SX1262 LoRa de alta precisión TCXO CDEBYTE E22-900M30S 915MHz 30dBm transmisor y receptor transceptor",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (864 vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (997 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$12–14",
+    "precio_referencia": "$6–8",
     "imagen": "/img/meshtastic__antenas-rf/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001656418903.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F4000543921245.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005001656418903",
-      "orders": 864,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005001656418903.html",
-      "capturado": "2026-11-01",
+      "id": "4000543921245",
+      "orders": 997,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/4000543921245.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
   {
     "rank": 5,
-    "nombre": "5 uds PL259 SO239 BNCK SMAK RP SMA a BNC UHF N macho hembra…",
-    "descripcion_corta": "5 uds PL259 SO239 BNCK SMAK RP SMA a BNC UHF N macho hembra convertidor de conector Coaxial RF para cámara CCTV",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (970 vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$3–5",
-    "imagen": "/img/meshtastic__antenas-rf/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009387347292.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005009387347292",
-      "orders": 970,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005009387347292.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 6,
-    "nombre": "Antena de helio de 915 MHZ",
-    "descripcion_corta": "Antena de helio de 915 MHZ, fibra de vidrio 915MHz LoRaWAN, fibra de vidrio impermeable para exteriores para HNT Hotspots Miner Bobcat Linxdot RAK Nebra",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (798 vendidos).",
-      "Calificación de 4.3/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$14–16",
-    "imagen": "/img/meshtastic__antenas-rf/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006428104797.html",
-    "badge": "Ticket alto",
-    "specs": [],
-    "_src": {
-      "id": "1005006428104797",
-      "orders": 798,
-      "rating": 4.3,
-      "url": "https://www.aliexpress.com/item/1005006428104797.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 7,
-    "nombre": "Amplificador de señal de antena Yagi para DJI NEO/Air 3/Mini…",
-    "descripcion_corta": "Amplificador de señal de antena Yagi para DJI NEO/Air 3/Mini 3/MINI 4K/4 PRO Drone RC-N1/N2/N3 extensor de rango de señal de control remoto",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (2.000+ vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__antenas-rf/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001436279059.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005001436279059",
-      "orders": 2000,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005001436279059.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 8,
-    "nombre": "Vention-Cable de extensión USB 3",
-    "descripcion_corta": "Vention-Cable de extensión USB 3,0, macho a hembra, 3,0, 2,0, para PS4, Xbox, Smart TV, PC",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (1K+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__antenas-rf/08.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32612960228.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "32612960228",
-      "orders": 1,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/32612960228.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 9,
-    "nombre": "Antena LoRa 868MHz",
-    "descripcion_corta": "Antena de frecuencia 868MHz diseñada para dispositivos LoRa y Meshtastic de corto alcance.",
-    "por_que_comprarlo": [
-      "Frecuencia estándar en Europa para comunicaciones LoRa",
-      "Rating de 4.9 con más de 5000 ventas confirmadas",
-      "Precio muy accesible entre $3 y $4"
-    ],
-    "precio_referencia": "$3–5",
-    "imagen": "/img/meshtastic__antenas-rf/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010572789349.html",
-    "badge": "El más vendido",
-    "specs": [
-      {
-        "k": "Frecuencia",
-        "v": "868 MHz"
-      },
-      {
-        "k": "Tipo de conector",
-        "v": "según modelo"
-      },
-      {
-        "k": "Ganancia",
-        "v": "según especificaciones"
-      }
-    ],
-    "_src": {
-      "id": "1005010572789349",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005010572789349.html",
-      "capturado": "2026-11-01",
-      "prevRank": 1
-    }
-  },
-  {
-    "rank": 10,
     "nombre": "Adaptador SMA RP-SMA a SMA",
     "descripcion_corta": "Conector pasivo para convertir RP-SMA macho a SMA estándar sin pérdida de señal.",
     "por_que_comprarlo": [
@@ -241,8 +100,8 @@
       "Rating de 4.9 y precio mínimo entre $1 y $3",
       "Accesorio esencial para interconectar diferentes tipos de conectores"
     ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__antenas-rf/10.webp",
+    "precio_referencia": "$2–4",
+    "imagen": "/img/meshtastic__antenas-rf/05.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007856979793.html",
     "badge": null,
     "specs": [
@@ -264,8 +123,123 @@
       "orders": 10000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005007856979793.html",
-      "capturado": "2026-11-01",
-      "prevRank": 5
+      "capturado": "2026-12-02",
+      "prevRank": 10
+    }
+  },
+  {
+    "rank": 6,
+    "nombre": "Antena LoRa 915MHz 868MHz para Meshtastic",
+    "descripcion_corta": "Antena LoRa 915MHz 868MHz para Meshtastic, Conector N Macho, Fibra de Vidrio, Antena LoraWAN, Antena 868 MHz para IoT Industrial",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (1.000+ vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$19–22",
+    "imagen": "/img/meshtastic__antenas-rf/06.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007018472860.html",
+    "badge": "Ticket alto",
+    "specs": [],
+    "_src": {
+      "id": "1005007018472860",
+      "orders": 1000,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005007018472860.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 7,
+    "nombre": "Amplificador de señal de antena Yagi para DJI NEO/Air 3/Mini…",
+    "descripcion_corta": "Amplificador de señal de antena Yagi para DJI NEO/Air 3/Mini 3/MINI 4K/4 PRO Drone RC-N1/N2/N3 extensor de rango de señal de control remoto",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (2.000+ vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$2–3",
+    "imagen": "/img/meshtastic__antenas-rf/07.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001436279059.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005001436279059",
+      "orders": 2000,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005001436279059.html",
+      "capturado": "2026-12-02",
+      "prevRank": 7
+    }
+  },
+  {
+    "rank": 8,
+    "nombre": "Cable UGREEN PD100W USB Tipo C a USB C para iPhone Duo 18Pro…",
+    "descripcion_corta": "Cable UGREEN PD100W USB Tipo C a USB C para iPhone Duo 18Pro 17 Samsung S26 25 iPad Laptop, Cable de Carga Rápida 5A con Chip E-Marker",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (50.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/meshtastic__antenas-rf/08.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006505041416.html",
+    "badge": "El más vendido",
+    "specs": [],
+    "_src": {
+      "id": "1005006505041416",
+      "orders": 50000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005006505041416.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 9,
+    "nombre": "Antena Flexible Nb-IoT de 915MHz/900/840/868/902-928 para…",
+    "descripcion_corta": "Antena Flexible Nb-IoT de 915MHz/900/840/868/902-928 para Módulo de Lectura de Medidores UAV, Omnidireccional, de Alta Ganancia, con Conector SMA",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (900+ vendidos).",
+      "Calificación de 4.4/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$5–6",
+    "imagen": "/img/meshtastic__antenas-rf/09.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006034175109.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005006034175109",
+      "orders": 900,
+      "rating": 4.4,
+      "url": "https://www.aliexpress.com/item/1005006034175109.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 10,
+    "nombre": "1 Uds 230V DC-3GHz BNC/TNC/F/SMA/N/UHF conector macho a…",
+    "descripcion_corta": "1 Uds 230V DC-3GHz BNC/TNC/F/SMA/N/UHF conector macho a hembra Protector contra sobretensiones",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (599 vendidos).",
+      "Calificación de 5/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/meshtastic__antenas-rf/10.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010169818047.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005010169818047",
+      "orders": 599,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005010169818047.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
     }
   }
 ]

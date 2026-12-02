@@ -1,8 +1,8 @@
 [
   {
     "rank": 1,
-    "nombre": "Caja porta baterías 18650",
-    "descripcion_corta": "Caja porta baterías 18650, 1 ranura, caja de almacenamiento de batería de 3,7 V, contenedor de plástico de 1/2/3/4 celdas con conexión de cables negros y r",
+    "nombre": "Batería de litio de iones de litio 2S 3S 4S",
+    "descripcion_corta": "Batería de litio de iones de litio 2S 3S 4S, placa de protección del cargador 18650 BMS 20A 25A 40A 60A, mejora el equilibrio con el Motor de taladro",
     "por_que_comprarlo": [
       "Está entre lo más pedido de su categoría en AliExpress (10.000+ vendidos).",
       "Calificación de 4.9/5 según los compradores.",
@@ -10,38 +10,38 @@
     ],
     "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__energia-montaje/01.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013266152794.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008158719416.html",
     "badge": "El más vendido",
     "specs": [],
     "_src": {
-      "id": "1005013266152794",
+      "id": "1005008158719416",
       "orders": 10000,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005013266152794.html",
-      "capturado": "2026-11-01",
-      "prevRank": 1
+      "url": "https://www.aliexpress.com/item/1005008158719416.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
     }
   },
   {
     "rank": 2,
-    "nombre": "10 Uds 18650 soporte para banco de energía 1X 3",
-    "descripcion_corta": "10 Uds 18650 soporte para banco de energía 1X 3,7 V 18650 soporte para batería caja de almacenamiento 1 ranura contenedor de batería con serie de cables DI",
+    "nombre": "Soporte para caja con clip para batería móvil 18650 de ranura…",
+    "descripcion_corta": "Soporte para caja con clip para batería móvil 18650 de ranura única con cables DIY",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (640 vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (537 vendidos).",
+      "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$4–5",
+    "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__energia-montaje/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009572586103.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32825161070.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005009572586103",
-      "orders": 640,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005009572586103.html",
-      "capturado": "2026-11-01",
+      "id": "32825161070",
+      "orders": 537,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/32825161070.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
@@ -64,89 +64,76 @@
       "orders": 5000,
       "rating": 4.8,
       "url": "https://www.aliexpress.com/item/1005009393447368.html",
-      "capturado": "2026-11-01",
+      "capturado": "2026-12-02",
       "prevRank": 3
     }
   },
   {
     "rank": 4,
-    "nombre": "Módulo cargador TP4056 para 18650",
-    "descripcion_corta": "Controlador de carga inteligente para baterías de litio con protección integrada.",
+    "nombre": "1-20 Piezas Módulo Cargador de Batería de Litio 18650 TP4056…",
+    "descripcion_corta": "1-20 Piezas Módulo Cargador de Batería de Litio 18650 TP4056 USB Tipo-C/Micro/Mini 5V 1A con Función de Protección Li-Ion",
     "por_que_comprarlo": [
-      "Controla carga automática y evita sobrecarga de celdas",
-      "Entrada micro-USB estándar para cualquier fuente de poder",
-      "Protección contra inversión de polaridad y cortocircuitos"
+      "Está entre lo más pedido de su categoría en AliExpress (820 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__energia-montaje/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010585482772.html",
-    "badge": "Mejor calidad-precio",
-    "specs": [
-      {
-        "k": "Compatibilidad",
-        "v": "Baterías 18650 1S"
-      },
-      {
-        "k": "Protección",
-        "v": "Sobrecarga, cortocircuito"
-      },
-      {
-        "k": "Entrada",
-        "v": "Micro-USB"
-      }
-    ],
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012807743923.html",
+    "badge": null,
+    "specs": [],
     "_src": {
-      "id": "1005010585482772",
-      "orders": 10000,
+      "id": "1005012807743923",
+      "orders": 820,
       "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005010585482772.html",
-      "capturado": "2026-11-01",
-      "prevRank": 4
+      "url": "https://www.aliexpress.com/item/1005012807743923.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
     }
   },
   {
     "rank": 5,
-    "nombre": "Caja impermeable ABS",
-    "descripcion_corta": "Caja impermeable ABS, caja de seguridad electrónica, cajas de plástico, caja de conexiones de alambre negro, organizador de plástico, caja impermeable IP67",
+    "nombre": "Caja de jugo con cubierta transparente/gris resistente al…",
+    "descripcion_corta": "Caja de jugo con cubierta transparente/gris resistente al agua IP67, caja de plástico ABS con bisagra para instrumentos electrónicos para exteriores",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (960 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–4",
+    "precio_referencia": "$12–14",
     "imagen": "/img/meshtastic__energia-montaje/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010037316351.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009909495336.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005010037316351",
-      "orders": 5000,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005010037316351.html",
-      "capturado": "2026-11-01",
+      "id": "1005009909495336",
+      "orders": 960,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005009909495336.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
   {
     "rank": 6,
-    "nombre": "Kit de soporte de montaje de mástil a mástil antioxidante de…",
-    "descripcion_corta": "Kit de soporte de montaje de mástil a mástil antioxidante de alta resistencia, pernos en U 304, abrazadera de mástil de antena doble para TV,CB,Ham, bloque",
+    "nombre": "Soporte fijo de antena para transceptor de Radio de coche",
+    "descripcion_corta": "Soporte fijo de antena para transceptor de Radio de coche, abrazadera de Clip de montaje para balcón",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (961 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (1.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–3",
+    "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__energia-montaje/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005190526225.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010285366901.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005005190526225",
-      "orders": 961,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005005190526225.html",
-      "capturado": "2026-11-01",
+      "id": "1005010285366901",
+      "orders": 1000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005010285366901.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
@@ -159,7 +146,7 @@
       "Calificación de 4.5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$13–15",
+    "precio_referencia": "$14–16",
     "imagen": "/img/meshtastic__energia-montaje/07.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009494810140.html",
     "badge": "Ticket alto",
@@ -169,76 +156,76 @@
       "orders": 3000,
       "rating": 4.5,
       "url": "https://www.aliexpress.com/item/1005009494810140.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 7
     }
   },
   {
     "rank": 8,
-    "nombre": "Caja de Conexiones Impermeable IP68",
-    "descripcion_corta": "Caja de Conexiones Impermeable IP68, Conector de Cable Eléctrico para Exteriores con Prensaestopas para Iluminación LED de Jardín, Cableado Solar",
+    "nombre": "5 uds IP68 impermeable M12 PG7/PG9/PG11 conector de…",
+    "descripcion_corta": "5 uds IP68 impermeable M12 PG7/PG9/PG11 conector de prensaestopas plástico Flex espiral Protector de alivio de tensión para rosca de Cable de 3,5-6mm",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (674 vendidos).",
-      "Calificación de 5/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (988 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–4",
+    "precio_referencia": "$3–4",
     "imagen": "/img/meshtastic__energia-montaje/08.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005012877856399.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32981704058.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005012877856399",
-      "orders": 674,
-      "rating": 5,
-      "url": "https://www.aliexpress.com/item/1005012877856399.html",
-      "capturado": "2026-11-01",
+      "id": "32981704058",
+      "orders": 988,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/32981704058.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
   {
     "rank": 9,
-    "nombre": "JST1.25mm 2 pines 3",
-    "descripcion_corta": "JST1.25mm 2 pines 3,7 V 700 mAh ~ 2000 mAh 402560 502560 702560 602560 802560 102560 batería Lipo de polímero de iones de litio recargable",
+    "nombre": "103450 3,7 V 2000mAh batería recargable de polímero de litio…",
+    "descripcion_corta": "103450 3,7 V 2000mAh batería recargable de polímero de litio jst PH 2,0mm enchufe de 2 pines para cámara navegador GPS MP5 auriculares Bluetooth",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (652 vendidos).",
+      "Está entre lo más pedido de su categoría en AliExpress (4.000+ vendidos).",
       "Calificación de 4.8/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$3–4",
     "imagen": "/img/meshtastic__energia-montaje/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009478581190.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009590723370.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005009478581190",
-      "orders": 652,
+      "id": "1005009590723370",
+      "orders": 4000,
       "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005009478581190.html",
-      "capturado": "2026-11-01",
+      "url": "https://www.aliexpress.com/item/1005009590723370.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
   {
     "rank": 10,
-    "nombre": "Disipador de calor de aluminio",
-    "descripcion_corta": "Disipador de calor de aluminio, radiador para Chip electrónico de RAM, LED, SSD, refrigeración con cinta conductora térmica",
+    "nombre": "10 unidades/lote",
+    "descripcion_corta": "10 unidades/lote, disipador de calor de aluminio de 20 x 20 x 6 mm, radiador para chips electrónicos, con cinta adhesiva térmica de doble cara para circuit",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (833 vendidos).",
-      "Calificación de 5/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (312 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$2–3",
     "imagen": "/img/meshtastic__energia-montaje/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005980308291.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32676372576.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005005980308291",
-      "orders": 833,
-      "rating": 5,
-      "url": "https://www.aliexpress.com/item/1005005980308291.html",
-      "capturado": "2026-11-01",
+      "id": "32676372576",
+      "orders": 312,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/32676372576.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   }

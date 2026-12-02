@@ -8,22 +8,137 @@
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$6–7",
+    "precio_referencia": "$17–19",
     "imagen": "/img/meshtastic__nodos/01.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009178059360.html",
     "badge": null,
     "specs": [],
     "_src": {
       "id": "1005009178059360",
-      "orders": 824,
+      "orders": 857,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005009178059360.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 1
     }
   },
   {
     "rank": 2,
+    "nombre": "2 uds Heltec LoRa32 V3 868MHz 915MHz Placa de desarrollo…",
+    "descripcion_corta": "2 uds Heltec LoRa32 V3 868MHz 915MHz Placa de desarrollo SX1262 pantalla OLED de 0,96 pulgadas BT + WIFI Lora Kit para Arduino IOT meshtástico",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (2.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$29–35",
+    "imagen": "/img/meshtastic__nodos/02.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008430005435.html",
+    "badge": "El más vendido",
+    "specs": [],
+    "_src": {
+      "id": "1005008430005435",
+      "orders": 2000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005008430005435.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 3,
+    "nombre": "LILYGO® TTGO Meshtastic T-Beam V1.2 ESP32 LoRa Placa de…",
+    "descripcion_corta": "LILYGO® TTGO Meshtastic T-Beam V1.2 ESP32 LoRa Placa de desarrollo 433MHz 868MHz 915MHz 923MHz WiFi BLE GPS pantalla OLED AXP2101",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (1.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$21–25",
+    "imagen": "/img/meshtastic__nodos/03.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F4001178678568.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "4001178678568",
+      "orders": 1000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/4001178678568.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 4,
+    "nombre": "LILYGO ® Dispositivo IoT Portátil T-LoRa-Pager ESP32-S3",
+    "descripcion_corta": "LILYGO ® Dispositivo IoT Portátil T-LoRa-Pager ESP32-S3, Pantalla de 2.33 Pulgadas, Teclado QWERTY, GPS, NFC/RFID, Versiones LoRa SX1262, Sensor AL",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (474 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$75–85",
+    "imagen": "/img/meshtastic__nodos/04.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009782586146.html",
+    "badge": "Ticket alto",
+    "specs": [],
+    "_src": {
+      "id": "1005009782586146",
+      "orders": 474,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005009782586146.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 5,
+    "nombre": "Seeed Studio XIAO NRF52840 Plus",
+    "descripcion_corta": "Seeed Studio XIAO NRF52840 Plus - XIAO NRF52840 Sense Plus - 20 GPIOs, Arduino/MicroPython/CircuitPython",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (861 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$8–10",
+    "imagen": "/img/meshtastic__nodos/05.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008326858009.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005008326858009",
+      "orders": 861,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005008326858009.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 6,
+    "nombre": "Kit de inicio meshtástico WisBlock",
+    "descripcion_corta": "Kit de inicio meshtástico WisBlock | El kit meshtástico básico RAK4631 para LoRa",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (2.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$19–22",
+    "imagen": "/img/meshtastic__nodos/06.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006901039995.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005006901039995",
+      "orders": 2000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005006901039995.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 7,
     "nombre": "1 Juego de placa de desarrollo de nudos Heltec LoRa32 V3 LoRa…",
     "descripcion_corta": "1 Juego de placa de desarrollo de nudos Heltec LoRa32 V3 LoRa 32 SX1262 ESP32-S3 Wifi BLE con antena macho 5DBi SMA para meshtastico",
     "por_que_comprarlo": [
@@ -31,146 +146,18 @@
       "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$14–16",
-    "imagen": "/img/meshtastic__nodos/02.webp",
+    "precio_referencia": "$17–20",
+    "imagen": "/img/meshtastic__nodos/07.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006802372624.html",
     "badge": null,
     "specs": [],
     "_src": {
       "id": "1005006802372624",
-      "orders": 966,
+      "orders": 842,
       "rating": 5,
       "url": "https://www.aliexpress.com/item/1005006802372624.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 3,
-    "nombre": "LILYGO T-Deck Plus Lora Mesh Radio con ESP32-S3 GPS LoRaWAN…",
-    "descripcion_corta": "LILYGO T-Deck Plus Lora Mesh Radio con ESP32-S3 GPS LoRaWAN para nodo de seguimiento de bolsillo meshtástico con antena externa",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (876 vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$90–105",
-    "imagen": "/img/meshtastic__nodos/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010229715680.html",
-    "badge": "Ticket alto",
-    "specs": [],
-    "_src": {
-      "id": "1005010229715680",
-      "orders": 876,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005010229715680.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 4,
-    "nombre": "LILYGO® TTGO T-Beam Placa de desarrollo ESP32 LoRa",
-    "descripcion_corta": "LILYGO® TTGO T-Beam Placa de desarrollo ESP32 LoRa, 433MHz, 868MHz, 915MHz, 923MHz, SX1278, SX1262, SX1276, módulo GPS, NEO-6M, GNSS, NEO-M8M",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (482 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$25–29",
-    "imagen": "/img/meshtastic__nodos/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005005252748010.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005005252748010",
-      "orders": 482,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005005252748010.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 5,
-    "nombre": "XIAO nRF52840 + Wio-SX1262 Meshtastic",
-    "descripcion_corta": "Kit minimalista con microcontrolador y módulo LoRa para construir nodos Meshtastic customizados.",
-    "por_que_comprarlo": [
-      "Precio más bajo de la lista, opción presupuestal",
-      "4000+ vendidos, el más solicitado por presupuesto limitado",
-      "Componentes de calidad para proyectos DIY y customización"
-    ],
-    "precio_referencia": "$10–12",
-    "imagen": "/img/meshtastic__nodos/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005008760784706.html",
-    "badge": "Mejor calidad-precio",
-    "specs": [
-      {
-        "k": "Componentes",
-        "v": "nRF52840 + SX1262"
-      },
-      {
-        "k": "Frecuencia LoRa",
-        "v": "868 MHz / 915 MHz"
-      },
-      {
-        "k": "Conectividad",
-        "v": "LoRa, Bluetooth"
-      }
-    ],
-    "_src": {
-      "id": "1005008760784706",
-      "orders": 4000,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005008760784706.html",
-      "capturado": "2026-11-01",
-      "prevRank": 5
-    }
-  },
-  {
-    "rank": 6,
-    "nombre": "Kit Meshcore Meshtastic RAK4631 para Módulo LoRa Inalámbrico…",
-    "descripcion_corta": "Kit Meshcore Meshtastic RAK4631 para Módulo LoRa Inalámbrico LoRaWAN SX1262 868MHz 915MHz, Placa Base RAK19007 con Antena LoRa",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (973 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$40–45",
-    "imagen": "/img/meshtastic__nodos/06.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009121382721.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005009121382721",
-      "orders": 973,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005009121382721.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 7,
-    "nombre": "Heltec Meshtastic Wifi LoRa 32 V3 con Carcasa V4 ESP32 Oled…",
-    "descripcion_corta": "Heltec Meshtastic Wifi LoRa 32 V3 con Carcasa V4 ESP32 Oled SX1262 Pantalla OLED Azul de 0.96 Pulgadas, Placa de Desarrollo para Arduino",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (762 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$16–19",
-    "imagen": "/img/meshtastic__nodos/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007819837624.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005007819837624",
-      "orders": 762,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005007819837624.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 2
     }
   },
   {
@@ -182,18 +169,18 @@
       "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$19–22",
+    "precio_referencia": "$18–21",
     "imagen": "/img/meshtastic__nodos/08.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005010623688250.html",
     "badge": null,
     "specs": [],
     "_src": {
       "id": "1005010623688250",
-      "orders": 927,
+      "orders": 950,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005010623688250.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 8
     }
   },
   {
@@ -205,40 +192,40 @@
       "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$35–40",
+    "precio_referencia": "$25–29",
     "imagen": "/img/meshtastic__nodos/09.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005003088139358.html",
     "badge": null,
     "specs": [],
     "_src": {
       "id": "1005003088139358",
-      "orders": 354,
+      "orders": 259,
       "rating": 5,
       "url": "https://www.aliexpress.com/item/1005003088139358.html",
-      "capturado": "2026-11-01",
+      "capturado": "2026-12-02",
       "prevRank": 9
     }
   },
   {
     "rank": 10,
-    "nombre": "1 Uds carrete RFM95 RFM96W RFM98W RFM69CW RFM69HCW SX1276…",
-    "descripcion_corta": "1 Uds carrete RFM95 RFM96W RFM98W RFM69CW RFM69HCW SX1276 SX1278 LoRa POPE módulo transceptor inalámbrico punto de alta calidad al por mayor",
+    "nombre": "Módulo Inalámbrico LoRa LLCC68 868Mhz 915Mhz 433 475Mhz…",
+    "descripcion_corta": "Módulo Inalámbrico LoRa LLCC68 868Mhz 915Mhz 433 475Mhz DX-LR20 22dBm 8KM de Largo Alcance, Módulo RF SMD con Fuente de Alimentación",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (792 vendidos).",
-      "Calificación de 5/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (814 vendidos).",
+      "Calificación de 4.7/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__nodos/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005003250070355.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009109218093.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005003250070355",
-      "orders": 792,
-      "rating": 5,
-      "url": "https://www.aliexpress.com/item/1005003250070355.html",
-      "capturado": "2026-11-01",
+      "id": "1005009109218093",
+      "orders": 814,
+      "rating": 4.7,
+      "url": "https://www.aliexpress.com/item/1005009109218093.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   }

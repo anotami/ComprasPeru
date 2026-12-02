@@ -1,6 +1,75 @@
 [
   {
     "rank": 1,
+    "nombre": "NEO-6M NEO-7M NEO-8M GY-NEO6MV2 GY-NEO7MV2 GY-NEO8MV2 Módulo…",
+    "descripcion_corta": "NEO-6M NEO-7M NEO-8M GY-NEO6MV2 GY-NEO7MV2 GY-NEO8MV2 Módulo GPS con Control de Vuelo EEPROM MWC APM2.5 antena grande para arduino",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (988 vendidos).",
+      "Calificación de 4.6/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$1–3",
+    "imagen": "/img/meshtastic__accesorios-gps/01.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006495592091.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005006495592091",
+      "orders": 988,
+      "rating": 4.6,
+      "url": "https://www.aliexpress.com/item/1005006495592091.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 2,
+    "nombre": "Módulo de pantalla OLED de 1",
+    "descripcion_corta": "Módulo de pantalla OLED de 1,3 \", Chip de unidad de Color blanco y azul SH1106 128X64 LED LCD de 1,3 pulgadas IIC I2C, comunicación para Arduino, 1 Uds.",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (684 vendidos).",
+      "Calificación de 4.8/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$3–4",
+    "imagen": "/img/meshtastic__accesorios-gps/02.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007531528220.html",
+    "badge": null,
+    "specs": [],
+    "_src": {
+      "id": "1005007531528220",
+      "orders": 684,
+      "rating": 4.8,
+      "url": "https://www.aliexpress.com/item/1005007531528220.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 3,
+    "nombre": "WeAct 2.9 ''2.13\" 2.9 2.13 pulgadas Módulo Epaper E-paper…",
+    "descripcion_corta": "WeAct 2.9 ''2.13\" 2.9 2.13 pulgadas Módulo Epaper E-paper E-Ink Pantalla EInk SPI Negro-Blanco Negro-Blanco-Rojo",
+    "por_que_comprarlo": [
+      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
+      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
+    ],
+    "precio_referencia": "$7–8",
+    "imagen": "/img/meshtastic__accesorios-gps/03.webp",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007010324473.html",
+    "badge": "Ticket alto",
+    "specs": [],
+    "_src": {
+      "id": "1005007010324473",
+      "orders": 5000,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/1005007010324473.html",
+      "capturado": "2026-12-02",
+      "prevRank": null
+    }
+  },
+  {
+    "rank": 4,
     "nombre": "Módulo GPS NEO-6M con antena grande",
     "descripcion_corta": "Módulo GPS de alta precisión con EEPROM integrada, compatible con sistemas de control de vuelo APM y MWC.",
     "por_que_comprarlo": [
@@ -9,7 +78,7 @@
       "Antena grande integrada para mejor recepción de señal"
     ],
     "precio_referencia": "$2–3",
-    "imagen": "/img/meshtastic__accesorios-gps/01.webp",
+    "imagen": "/img/meshtastic__accesorios-gps/04.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006966208907.html",
     "badge": "El más vendido",
     "specs": [
@@ -31,99 +100,30 @@
       "orders": 5000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005006966208907.html",
-      "capturado": "2026-11-01",
-      "prevRank": 4
-    }
-  },
-  {
-    "rank": 2,
-    "nombre": "Módulo de pantalla OLED de 1",
-    "descripcion_corta": "Módulo de pantalla OLED de 1,3 \", Chip de unidad de Color blanco y azul SH1106 128X64 LCD LED de 1,3 pulgadas IIC I2C, comunicación",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (5.000+ vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__accesorios-gps/02.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006862867338.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "1005006862867338",
-      "orders": 5000,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005006862867338.html",
-      "capturado": "2026-11-01",
-      "prevRank": 2
-    }
-  },
-  {
-    "rank": 3,
-    "nombre": "Tarjeta de Pantalla Electrónica para Etiquetas de Precio Gicisky",
-    "descripcion_corta": "Tarjeta de Pantalla Electrónica para Etiquetas de Precio Gicisky, Pantalla Epaper Eink de 2.1, 2.9, 4.2 y 7.5 Pulgadas, Versión Bluetooth, Software de Oper",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (658 vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$11–13",
-    "imagen": "/img/meshtastic__accesorios-gps/03.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005002399342939.html",
-    "badge": "Ticket alto",
-    "specs": [],
-    "_src": {
-      "id": "1005002399342939",
-      "orders": 658,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005002399342939.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
-    }
-  },
-  {
-    "rank": 4,
-    "nombre": "Antena GPS activa VSWR de alto rendimiento superior de señal",
-    "descripcion_corta": "Antena GPS activa VSWR de alto rendimiento superior de señal, 6x20x6mm, pequeña y delgada, importada de",
-    "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (909 vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
-      "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
-    ],
-    "precio_referencia": "$1–3",
-    "imagen": "/img/meshtastic__accesorios-gps/04.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32686638729.html",
-    "badge": null,
-    "specs": [],
-    "_src": {
-      "id": "32686638729",
-      "orders": 909,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/32686638729.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 1
     }
   },
   {
     "rank": 5,
-    "nombre": "10 Uds SH 1,0mm conector de Cable DIY SH1.0 JST…",
-    "descripcion_corta": "10 Uds SH 1,0mm conector de Cable DIY SH1.0 JST 2/3/4/5/6/7/8/9/10/11/12Pin línea electrónica enchufe de Terminal de doble conexión 28AWG",
+    "nombre": "10 Sets de Conectores SH1.0 1.25 ZH1.5 PH2.0 XH2.54",
+    "descripcion_corta": "10 Sets de Conectores SH1.0 1.25 ZH1.5 PH2.0 XH2.54, Carcasa Hembra con Cable de 10/20/30cm + Pin Macho de 2/3/4/5/6/7/8/9/10/12 Pines",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (971 vendidos).",
-      "Calificación de 5/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (muchas ventas).",
+      "Vendedor con buena reputación.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__accesorios-gps/05.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007877670227.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009087160808.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005007877670227",
-      "orders": 971,
-      "rating": 5,
-      "url": "https://www.aliexpress.com/item/1005007877670227.html",
-      "capturado": "2026-11-01",
+      "id": "1005009087160808",
+      "orders": 0,
+      "rating": 0,
+      "url": "https://www.aliexpress.com/item/1005009087160808.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
@@ -136,7 +136,7 @@
       "Compatible con control de vuelo y compatible con NEO-M8N",
       "5.000+ vendidos a precio accesible"
     ],
-    "precio_referencia": "$1–3",
+    "precio_referencia": "$3–5",
     "imagen": "/img/meshtastic__accesorios-gps/06.webp",
     "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009516593400.html",
     "badge": null,
@@ -159,30 +159,30 @@
       "orders": 5000,
       "rating": 4.8,
       "url": "https://www.aliexpress.com/item/1005009516593400.html",
-      "capturado": "2026-11-01",
+      "capturado": "2026-12-02",
       "prevRank": 6
     }
   },
   {
     "rank": 7,
-    "nombre": "Pantalla LCD IPS de 1.14 Pulgadas 135x240 SPI ST7789",
-    "descripcion_corta": "Pantalla LCD IPS de 1.14 Pulgadas 135x240 SPI ST7789, Módulo de Pantalla TFT de 65K Colores para Proyectos DIY con Raspberry Pi ESP32 STM32",
+    "nombre": "Pantalla TFT 0",
+    "descripcion_corta": "Pantalla TFT 0,96 1,3 1,77 1,8 pulgadas IPS 7P SPI HD 65K Módulo LCD a todo color ST7735 / ST7789 Drive IC 80*160 240*240 (no OLED)",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (380 vendidos).",
-      "Calificación de 4.9/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (956 vendidos).",
+      "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__accesorios-gps/07.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005009949956033.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005001621932172.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005009949956033",
-      "orders": 380,
-      "rating": 4.9,
-      "url": "https://www.aliexpress.com/item/1005009949956033.html",
-      "capturado": "2026-11-01",
+      "id": "1005001621932172",
+      "orders": 956,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005001621932172.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
@@ -205,53 +205,53 @@
       "orders": 50000,
       "rating": 4.9,
       "url": "https://www.aliexpress.com/item/1005006996497323.html",
-      "capturado": "2026-11-01",
-      "prevRank": null
+      "capturado": "2026-12-02",
+      "prevRank": 8
     }
   },
   {
     "rank": 9,
-    "nombre": "Caja de batería RTC para Raspberry Pi 5",
-    "descripcion_corta": "Caja de batería RTC para Raspberry Pi 5, soporte de reloj en tiempo Real con o sin batería, módulo de batería de reloj en tiempo Real",
+    "nombre": "10 Uds BS-1220-2 CR1220 CR1225 3V soporte de batería de botón…",
+    "descripcion_corta": "10 Uds BS-1220-2 CR1220 CR1225 3V soporte de batería de botón paquete SMD chapado en oro",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (867 vendidos).",
-      "Calificación de 4.8/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (502 vendidos).",
+      "Calificación de 4.9/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
-    "precio_referencia": "$2–4",
+    "precio_referencia": "$1–3",
     "imagen": "/img/meshtastic__accesorios-gps/09.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005007400943047.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F32975239234.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005007400943047",
-      "orders": 867,
-      "rating": 4.8,
-      "url": "https://www.aliexpress.com/item/1005007400943047.html",
-      "capturado": "2026-11-01",
+      "id": "32975239234",
+      "orders": 502,
+      "rating": 4.9,
+      "url": "https://www.aliexpress.com/item/32975239234.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   },
   {
     "rank": 10,
-    "nombre": "Cable de extensión de antena WIFI Pigtail RG178",
-    "descripcion_corta": "Cable de extensión de antena WIFI Pigtail RG178, u.FL MHF hembra a SMA/RP-SMA hembra, puente de montaje en Panel con brida de 2 orificios, 1 ud.",
+    "nombre": "1 unidad u.FL MHF a RP-SMA/SMA hembra 2 orificios brida…",
+    "descripcion_corta": "1 unidad u.FL MHF a RP-SMA/SMA hembra 2 orificios brida montaje en Panel RF1.13MM Pigtail WIFI antena Cable de extensión puente",
     "por_que_comprarlo": [
-      "Está entre lo más pedido de su categoría en AliExpress (782 vendidos).",
-      "Calificación de 4.7/5 según los compradores.",
+      "Está entre lo más pedido de su categoría en AliExpress (998 vendidos).",
+      "Calificación de 5/5 según los compradores.",
       "Toca el botón para ver precio del día, fotos reales y opiniones antes de comprar."
     ],
     "precio_referencia": "$2–4",
     "imagen": "/img/meshtastic__accesorios-gps/10.webp",
-    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005003716914655.html",
+    "link_afiliado": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c4sIHNAn&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005006515358777.html",
     "badge": null,
     "specs": [],
     "_src": {
-      "id": "1005003716914655",
-      "orders": 782,
-      "rating": 4.7,
-      "url": "https://www.aliexpress.com/item/1005003716914655.html",
-      "capturado": "2026-11-01",
+      "id": "1005006515358777",
+      "orders": 998,
+      "rating": 5,
+      "url": "https://www.aliexpress.com/item/1005006515358777.html",
+      "capturado": "2026-12-02",
       "prevRank": null
     }
   }
